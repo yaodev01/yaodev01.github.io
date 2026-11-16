@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>yaodev — Simple tools. Better creations.</title>
-<meta name="description" content="Lightweight Windows desktop apps for streamers and PNGTuber creators: Streamless Desktop and HeyTuber.">
+<meta name="description" content="Free indie apps for streamers and creators: Streamless Desktop, HeyTuber, and EasyMirror.">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="yaodev — Simple tools. Better creations.">
 <meta property="og:description" content="Streamless Desktop and HeyTuber: lightweight, open-source Windows apps for creators.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
@@ -248,7 +248,24 @@ html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] h3{letter-spacing:0;line-height:
 .top{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--blue);font-size:18px;box-shadow:0 8px 20px rgba(15,23,42,.12);cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s;z-index:40}
 .top.show{opacity:1;transform:none;pointer-events:auto}.top:hover{background:var(--lb)}
 .wn li{animation:none}.js .card.in .wn li{animation:rise .5s both}
-.wn li:nth-child(2){animation-delay:.07s!important}.wn li:nth-child(3){animation-delay:.14s!important}.wn li:nth-child(4){animation-delay:.21s!important}.wn li:nth-child(5){animation-delay:.28s!important}.wn li:nth-child(6){animation-delay:.35s!important}
+.wn li:nth-child(2){animation-delay:.07s!important}.wn li:nth-child(3){animation-delay:.14s!important}.wn li:nth-child(4){animation-delay:.21s!important}.wn li:nth-child(5){animation-delay:.28s!important}.wn li:nth-child(6){animation-delay:.35s!important}.wn li:nth-child(7){animation-delay:.42s!important}.wn li:nth-child(8){animation-delay:.49s!important}
+.c-mir{background:#F0FBF8;--acc:#0D9488;border-color:#CFEDE6}
+.c-mir::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(13,148,136,.1),transparent 60%)}
+.c-mir .pri{background:var(--acc);border-color:var(--acc)}
+.dl-btn[aria-disabled=true]{opacity:.6;cursor:not-allowed;pointer-events:none}
+.mir .body{display:flex;align-items:center;gap:10px;padding:14px;background:var(--soft)}
+.ph{width:44px;aspect-ratio:9/18;border:3px solid #1E293B;border-radius:10px;background:#fff;padding:4px;display:grid;gap:3px;align-content:start;flex:0 0 auto}
+.ph u{display:block;height:6px;border-radius:3px;background:#C7D7F5}.ph u:first-child{height:14px;background:#99F6E4}
+.lk{flex:1;display:flex;justify-content:space-around}.lk i{width:6px;height:6px;border-radius:50%;background:#CBD5E1}
+.mir.on .lk i{background:#0D9488;animation:blink 1s infinite}.mir.on .lk i:nth-child(2){animation-delay:.2s}.mir.on .lk i:nth-child(3){animation-delay:.4s}
+.view{flex:0 0 52%;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center}
+.view .ph{width:28%;opacity:.25;transform:scale(.92);transition:opacity .4s,transform .4s}.mir.on .view .ph{opacity:1;transform:none}
+.mir .ctl{margin:0;padding:0 14px 14px;background:var(--soft);justify-content:space-between}
+.st{display:flex;align-items:center;gap:6px;font-weight:600}.st::before{content:"";width:8px;height:8px;border-radius:50%;background:#CBD5E1}.mir.on .st::before{background:#22C55E}
+.mir .go{background:#0D9488}.mir .go.stop{background:#EF4444}
+.cfg{display:flex;gap:6px;padding:0 14px 10px;background:var(--soft)}
+.cfg span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-weight:600;cursor:pointer;transition:.15s;-webkit-user-select:none;user-select:none}
+.cfg span:hover{border-color:#0D9488;color:#0D9488}
 @media(max-width:960px){
 .burger{display:flex}.nav>.btn{display:none}
 nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 16px 16px}
@@ -288,7 +305,7 @@ header.open nav{display:block}nav ul{flex-direction:column}nav a{padding:12px;fo
 </div></section>
 
 <section class="sec" id="products"><div class="wrap">
-<div class="head"><h2>Meet the tools.</h2><p>Two lightweight applications. Different creative possibilities.</p></div>
+<div class="head"><h2>Meet the tools.</h2><p>Three apps. Different creative possibilities.</p></div>
 
 <article class="card c-sl" aria-labelledby="sl-n">
 <div>
@@ -325,6 +342,18 @@ header.open nav{display:block}nav ul{flex-direction:column}nav a{padding:12px;fo
 </div>
 </div>
 </article>
+<article class="card c-mir" aria-labelledby="mir-n">
+<div>
+<p class="eyebrow">SCREEN MIRRORING SOFTWARE</p>
+<h3 id="mir-n">EasyMirror</h3>
+<p class="tag">Your Screen, Your Control.</p>
+<p class="desc">A simple Windows application that mirrors your Android device to your computer with customizable quality and performance settings.</p>
+<ul class="feat"><li>Device Detection</li><li>USB &amp; Wi-Fi Support</li><li>720p, 1080p, or Original Quality</li><li>Fast, Balanced &amp; Smooth Modes</li><li>30 to 120 FPS</li><li>Screenshot</li><li>Screen Recording</li><li>Audio Control</li><li>Battery Saving</li></ul><p class="plat-l">Requirements</p><ul class="plats"><li>Windows 10 / 11</li><li>Android device</li><li>USB Debugging</li><li>ADB</li></ul>
+<div class="dl" id="dl-mir"><div class="btns"><a class="btn pri dl-btn" href="https://github.com/yaodev01/Easymirror/releases/download/v1.0.0/EasyMirror.exe" download="EasyMirror.exe">Download EasyMirror</a></div>
+<dl class="dl-info"><div><dt>Platform</dt><dd>Windows 10 / 11</dd></div><div><dt>Latest version</dt><dd>v1.0.0</dd></div></dl><div class="wn"><p>What’s new</p><ul><li>Android Device Detection</li><li>USB &amp; Wi-Fi Screen Mirroring</li><li>Wireless Mirroring Mode</li><li>Quality Presets &amp; Performance Modes</li><li>Frame Rates up to 120 FPS</li><li>Screenshot &amp; Screen Recording</li><li>Audio Control &amp; Battery Saving</li><li>Modern, User-Friendly Interface</li></ul></div></div>
+</div>
+<div class="cv" data-t="mir"></div>
+</article>
 </div></section>
 
 <section class="sec alt" id="why"><div class="wrap">
@@ -339,20 +368,22 @@ header.open nav{display:block}nav ul{flex-direction:column}nav a{padding:12px;fo
 <div>
 <p class="eyebrow">ABOUT</p>
 <h2>An independent project, made personally.</h2>
-<p class="lead2">Streamless Desktop and HeyTuber are indie projects, built and maintained personally to make content creation a little easier. They are shared openly so anyone can use them.</p>
+<p class="lead2">Streamless Desktop, HeyTuber, and EasyMirror are indie projects, built and maintained personally to make content creation a little easier. They are shared openly so anyone can use them.</p>
 </div>
 <div class="ab-list">
 <div class="ab-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><div><h3>Indie &amp; personal</h3><p>Designed, built, and maintained personally as an independent project.</p></div></div>
 <div class="ab-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg><div><h3>Free to use, not for resale</h3><p>Use the apps freely for your streams and creations. The one request: please don’t sell or resell them, out of respect for the creator and the work behind them.</p></div></div>
-<div class="ab-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16l5-5 4 4 7-8M15 7h5v5"/></svg><div><h3>Still growing</h3><p>Both apps will continue to be developed, with new versions released over time.</p></div></div>
+<div class="ab-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16l5-5 4 4 7-8M15 7h5v5"/></svg><div><h3>Still growing</h3><p>All apps will continue to be developed, with new versions released over time.</p></div></div>
 </div>
 </div></section>
 
 <section class="sec alt" id="faq"><div class="wrap">
 <div class="head"><h2>Questions, answered.</h2></div>
 <div class="faq">
-<details><summary>Are these applications free?</summary><p>Yes. Both apps are free to use, with one request: please don’t sell or resell them, out of respect for the creator.</p></details>
-<details><summary>Which operating systems are supported?</summary><p>Streamless Desktop is built for Windows desktop, and HeyTuber supports Windows 10 and 11. We don’t currently list builds for other systems.</p></details>
+<details><summary>Are these applications free?</summary><p>Yes. All apps are free to use, with one request: please don’t sell or resell them, out of respect for the creator.</p></details>
+<details><summary>Which operating systems are supported?</summary><p>Streamless Desktop is built for Windows desktop, while HeyTuber and EasyMirror support Windows 10 and 11 (EasyMirror mirrors Android devices). We don’t currently list builds for other systems.</p></details>
+<details><summary>What is EasyMirror?</summary><p>EasyMirror is a Windows app that mirrors your Android phone screen to your PC over USB or Wi-Fi. It requires an Android device with USB debugging enabled and ADB (Android Debug Bridge).</p></details>
+<details><summary>How do I use EasyMirror?</summary><p>Connect your Android phone to your PC via USB, enable USB debugging, open EasyMirror, choose your settings, and click Start Mirroring. For wireless mirroring, switch to Wi-Fi mode and unplug the USB cable first.</p></details>
 <details><summary>How do I download Streamless Desktop?</summary><p>Streamless Desktop comes in two versions: an Installer and a Portable build. Use the matching Download button and the file downloads straight to your computer.</p></details>
 <details><summary>How do I use HeyTuber with my PNG avatar?</summary><p>HeyTuber works with PNG avatars and reacts to your microphone, switching between idle and speaking expressions automatically.</p></details>
 <details><summary>Where can I find updates and new releases?</summary><p>New versions are published on this page. The download buttons are updated whenever a new release is available.</p></details>
@@ -363,14 +394,15 @@ header.open nav{display:block}nav ul{flex-direction:column}nav a{padding:12px;fo
 
 <footer><div class="wrap">
 <div class="fg">
-<div><a class="logo" href="#home"><i></i><span>yao<b>dev</b></span></a><p>Simple tools. Better creations. Independent desktop apps that make content creation easier.</p></div>
-<div><h4>Products</h4><ul><li><a href="#products">Streamless Desktop</a></li><li><a href="#products">HeyTuber</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-<div><h4>Download</h4><ul><li><a href="https://github.com/yaodev01/Streamless-Desktop/releases/download/installer.v1.3.0/Streamless.Installer.zip" download>Streamless Installer</a></li><li><a href="https://github.com/yaodev01/Streamless-Desktop/releases/download/v1.3.0/Streamless.Portable.zip" download>Streamless Portable</a></li><li><a href="https://github.com/yaodev01/heytube/releases/download/v2.5.0/HEYTUBER_Windows_Portable.zip" download>HeyTuber</a></li></ul></div>
+<div><a class="logo" href="#home"><i></i><span>yao<b>dev</b></span></a><p>Simple tools. Better creations. Independent apps that make content creation easier.</p></div>
+<div><h4>Products</h4><ul><li><a href="#products">Streamless Desktop</a></li><li><a href="#products">HeyTuber</a></li><li><a href="#products">EasyMirror</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+<div><h4>Download</h4><ul><li><a href="https://github.com/yaodev01/Streamless-Desktop/releases/download/installer.v1.3.0/Streamless.Installer.zip" download>Streamless Installer</a></li><li><a href="https://github.com/yaodev01/Streamless-Desktop/releases/download/v1.3.0/Streamless.Portable.zip" download>Streamless Portable</a></li><li><a href="https://github.com/yaodev01/heytube/releases/download/v2.5.0/HEYTUBER_Windows_Portable.zip" download>HeyTuber</a></li><li><a href="https://github.com/yaodev01/Easymirror/releases/download/v1.0.0/EasyMirror.exe" download>EasyMirror</a></li></ul></div>
 </div>
 <div class="fb"><span id="copy">© 2026 yaodev. All rights reserved.</span><span>Made for creators. Built with simplicity.</span></div>
 </div></footer>
 
 <button class="top" type="button" aria-label="Back to top">↑</button>
+<template id="t-mir"><div class="win mir"><div class="tb"><i></i><i></i><i></i><span>EasyMirror</span></div><div class="body"><div class="ph"><u></u><u></u><u></u></div><div class="lk"><i></i><i></i><i></i></div><div class="view"><div class="ph"><u></u><u></u><u></u><u></u></div></div></div><div class="cfg"><span>USB</span><span>1080p</span><span>60 FPS</span></div><div class="ctl"><span class="st">Ready</span><button type="button" class="go mgo">Start mirroring</button></div></div></template>
 <template id="t-sl"><div class="win sl"><div class="tb"><i></i><i></i><i></i><span>Streamless Desktop</span></div><div class="body"><aside><h6>Scenes</h6><p class="on">Gameplay</p><p>Camera Live</p><p>Just Chatting</p><h6>Sources</h6><p>Display capture</p><p>Facecam</p><p>Overlay</p></aside><main><div class="pv"><u class="sun"></u><u class="hill"></u><u class="live">LIVE</u><u class="ov">Chat overlay</u><u class="m m1">Nice stream!</u><u class="m m2">GG, let’s go</u><u class="cam"></u></div><div class="ctl"><span class="mt"><b></b></span><span class="mt"><b></b></span><button type="button" class="go">Go Live</button></div></main></div></div></template>
 <template id="t-hey"><div class="win"><div class="tb"><i></i><i></i><i></i><span>HeyTuber</span></div><div class="body"><div class="sav" data-av="closed"></div><div class="row"><span>Microphone</span><span class="lvl"><i></i><i></i><i></i><i></i><i></i></span></div></div></div></template>
 
@@ -379,7 +411,7 @@ header.open nav{display:block}nav ul{flex-direction:column}nav a{padding:12px;fo
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 
 /* i18n */
-const MD='Lightweight Windows desktop apps for streamers and PNGTuber creators: Streamless Desktop and HeyTuber.';
+const MD='Free indie apps for streamers and creators: Streamless Desktop, HeyTuber, and EasyMirror.';
 const D={
 "Skip to content":["Langsung ke konten","コンテンツへスキップ"],
 "Home":["Beranda","ホーム"],"Products":["Produk","製品"],"About":["Tentang","概要"],"Open Source":["Open Source","オープンソース"],
@@ -389,7 +421,7 @@ const D={
 "Discover lightweight desktop applications built for streamers, PNGTuber creators, and anyone who loves creating content.":["Temukan aplikasi desktop ringan untuk streamer, kreator PNGTuber, dan siapa pun yang suka membuat konten.","配信者やPNGTuberクリエイター、コンテンツ制作が好きなすべての人のための、軽量なデスクトップアプリをご紹介します。"],
 "Free to use":["Gratis dipakai","無料で利用可能"],"Open source":["Open source","オープンソース"],"Windows desktop":["Desktop Windows","Windowsデスクトップ"],
 "Meet the tools.":["Kenali alat-alatnya.","ツールを見てみましょう。"],
-"Two lightweight applications. Different creative possibilities.":["Dua aplikasi ringan. Kemungkinan kreatif yang berbeda.","2つの軽量アプリ。それぞれ異なる創作の可能性。"],
+"Three apps. Different creative possibilities.":["Tiga aplikasi. Kemungkinan kreatif yang berbeda.","3つのアプリ。それぞれ異なる創作の可能性。"],
 "LIVE STREAMING SOFTWARE":["SOFTWARE LIVE STREAMING","ライブ配信ソフト"],
 "Stream smarter. Create better.":["Streaming lebih cerdas. Berkarya lebih baik.","もっとスマートに配信、もっと良い創作を。"],
 "A simple and lightweight streaming studio for Windows. Manage your scenes, customize overlays, and create engaging live streams without the complexity of traditional streaming software.":["Studio streaming yang simpel dan ringan untuk Windows. Kelola scene, sesuaikan overlay, dan buat live stream yang menarik tanpa kerumitan software streaming tradisional.","Windows向けのシンプルで軽量な配信スタジオ。シーンの管理やオーバーレイのカスタマイズができ、従来の配信ソフトのような複雑さなしに魅力的なライブ配信を作れます。"],
@@ -421,28 +453,28 @@ const D={
 "Explore the code, understand how things work, and contribute to the projects.":["Jelajahi kodenya, pahami cara kerjanya, dan berkontribusi pada proyek ini.","コードを読み、仕組みを理解し、プロジェクトに貢献できます。"],
 "ABOUT":["TENTANG","ABOUT"],
 "An independent project, made personally.":["Proyek indie, dibuat secara pribadi.","個人で作る、インディープロジェクト。"],
-"Streamless Desktop and HeyTuber are indie projects, built and maintained personally to make content creation a little easier. They are shared openly so anyone can use them.":["Streamless Desktop dan HeyTuber adalah proyek indie yang dibuat dan dirawat secara pribadi agar membuat konten sedikit lebih mudah. Keduanya dibagikan secara terbuka agar siapa pun bisa memakainya.","Streamless DesktopとHeyTuberは、コンテンツ制作を少しでも楽にするために個人で開発・運営しているインディープロジェクトです。誰でも使えるよう、オープンに公開しています。"],
+"Streamless Desktop, HeyTuber, and EasyMirror are indie projects, built and maintained personally to make content creation a little easier. They are shared openly so anyone can use them.":["Streamless Desktop, HeyTuber, dan EasyMirror adalah proyek indie yang dibuat dan dirawat secara pribadi agar membuat konten sedikit lebih mudah. Semuanya dibagikan secara terbuka agar siapa pun bisa memakainya.","Streamless Desktop、HeyTuber、EasyMirrorは、コンテンツ制作を少しでも楽にするために個人で開発・運営しているインディープロジェクトです。誰でも使えるよう、オープンに公開しています。"],
 "Indie & personal":["Indie & personal","インディー・個人開発"],
 "Designed, built, and maintained personally as an independent project.":["Dirancang, dibuat, dan dirawat secara pribadi sebagai proyek independen.","独立したプロジェクトとして、設計から開発・運用まで個人で行っています。"],
 "Free to use, not for resale":["Gratis dipakai, tidak untuk dijual kembali","無料で利用可、転売は禁止"],
 "Use the apps freely for your streams and creations. The one request: please don’t sell or resell them, out of respect for the creator and the work behind them.":["Pakai aplikasi ini dengan bebas untuk stream dan karyamu. Satu permintaan: mohon jangan menjual atau menjual kembali, demi menghargai kreator dan kerja di baliknya.","配信や制作に自由にお使いください。お願いはひとつだけ。制作者と作品への敬意として、販売や転売はしないでください。"],
 "Still growing":["Terus berkembang","進化し続けます"],
-"Both apps will continue to be developed, with new versions released over time.":["Kedua aplikasi akan terus dikembangkan, dengan versi baru dirilis dari waktu ke waktu.","両アプリは今後も開発を続け、新しいバージョンを順次公開していきます。"],
+"All apps will continue to be developed, with new versions released over time.":["Semua aplikasi akan terus dikembangkan, dengan versi baru dirilis dari waktu ke waktu.","すべてのアプリは今後も開発を続け、新しいバージョンを順次公開していきます。"],
 "Questions, answered.":["Pertanyaan umum.","よくある質問"],
 "Are these applications free?":["Apakah aplikasi ini gratis?","これらのアプリは無料ですか？"],
-"Yes. Both apps are free to use, with one request: please don’t sell or resell them, out of respect for the creator.":["Ya. Kedua aplikasi gratis dipakai, dengan satu permintaan: mohon jangan menjual atau menjual kembali demi menghargai kreatornya.","はい。どちらも無料でお使いいただけます。お願いは、制作者への敬意として販売や転売をしないことです。"],
+"Yes. All apps are free to use, with one request: please don’t sell or resell them, out of respect for the creator.":["Ya. Semua aplikasi gratis dipakai, dengan satu permintaan: mohon jangan menjual atau menjual kembali demi menghargai kreatornya.","はい。すべてのアプリを無料でお使いいただけます。お願いは、制作者への敬意として販売や転売をしないことです。"],
 "Which operating systems are supported?":["Sistem operasi apa yang didukung?","対応OSは？"],
-"Streamless Desktop is built for Windows desktop, and HeyTuber supports Windows 10 and 11. We don’t currently list builds for other systems.":["Streamless Desktop dibuat untuk desktop Windows, dan HeyTuber mendukung Windows 10 dan 11. Saat ini belum ada build untuk sistem lain.","Streamless DesktopはWindowsデスクトップ向け、HeyTuberはWindows 10/11に対応しています。現在、他のOS向けのビルドは提供していません。"],
+"Streamless Desktop is built for Windows desktop, while HeyTuber and EasyMirror support Windows 10 and 11 (EasyMirror mirrors Android devices). We don’t currently list builds for other systems.":["Streamless Desktop dibuat untuk desktop Windows, sedangkan HeyTuber dan EasyMirror mendukung Windows 10 dan 11 (EasyMirror menampilkan layar perangkat Android). Saat ini belum ada build untuk sistem lain.","Streamless DesktopはWindowsデスクトップ向け、HeyTuberとEasyMirrorはWindows 10/11に対応しています（EasyMirrorはAndroidデバイスをミラーリングします）。現在、他のOS向けのビルドは提供していません。"],
 "How do I download Streamless Desktop?":["Bagaimana cara mengunduh Streamless Desktop?","Streamless Desktopはどうやってダウンロードしますか？"],
 "Streamless Desktop comes in two versions: an Installer and a Portable build. Use the matching Download button and the file downloads straight to your computer.":["Streamless Desktop hadir dalam dua versi: Installer dan Portable. Pilih tombol Unduh yang sesuai, dan file langsung terunduh ke komputermu.","Streamless Desktopにはインストーラー版とポータブル版の2種類があります。使いたい方のダウンロードボタンを押すと、ファイルがそのままパソコンにダウンロードされます。"],
 "How do I use HeyTuber with my PNG avatar?":["Bagaimana memakai HeyTuber dengan avatar PNG-ku?","PNGアバターでHeyTuberを使うには？"],
 "Where can I find updates and new releases?":["Di mana saya bisa menemukan pembaruan dan rilis baru?","アップデートや新しいリリースはどこで確認できますか？"],
 "Ready to start creating?":["Siap mulai berkarya?","さあ、つくり始めましょう。"],
 "Pick a tool, download it, and make something.":["Pilih alatnya, unduh, lalu mulai berkarya.","ツールを選んでダウンロードし、制作を始めましょう。"],
-"Simple tools. Better creations. Independent desktop apps that make content creation easier.":["Alat sederhana. Karya lebih baik. Aplikasi desktop independen yang membuat pembuatan konten lebih mudah.","シンプルなツールで、より良い創作を。コンテンツ制作を楽にする、独立したデスクトップアプリ。"],
+"Simple tools. Better creations. Independent apps that make content creation easier.":["Alat sederhana. Karya lebih baik. Aplikasi independen yang membuat pembuatan konten lebih mudah.","シンプルなツールで、より良い創作を。コンテンツ制作を楽にする、独立したアプリ。"],
 "Made for creators. Built with simplicity.":["Dibuat untuk kreator. Dibangun dengan kesederhanaan.","クリエイターのために。シンプルさを大切に。"],
 "All rights reserved.":["Seluruh hak dilindungi.","無断転載を禁じます。"],
-[MD]:["Aplikasi desktop Windows yang ringan untuk streamer dan kreator PNGTuber: Streamless Desktop dan HeyTuber.","配信者とPNGTuberクリエイター向けの、軽量なWindowsデスクトップアプリ：Streamless DesktopとHeyTuber。"],
+[MD]:["Aplikasi indie gratis untuk streamer dan kreator: Streamless Desktop, HeyTuber, dan EasyMirror.","配信者とクリエイターのための無料インディーアプリ：Streamless Desktop、HeyTuber、EasyMirror。"],
 "Download Installer":["Unduh Installer","インストーラーをダウンロード"],"Download Portable":["Unduh Portable","ポータブル版をダウンロード"],"Installer":["Installer","インストーラー"],"Portable":["Portable","ポータブル"],"What’s new":["Yang baru","新機能"],"Back to top":["Kembali ke atas","ページの先頭へ"],
 "HeyTuber works with PNG avatars and reacts to your microphone, switching between idle and speaking expressions automatically.":["HeyTuber bekerja dengan avatar PNG dan merespons mikrofonmu, otomatis berganti antara ekspresi diam dan berbicara.","HeyTuberはPNGアバターに対応し、マイクの音声に反応して待機と発話の表情を自動で切り替えます。"],
 "New versions are published on this page. The download buttons are updated whenever a new release is available.":["Versi baru dipublikasikan di halaman ini. Tombol unduh diperbarui setiap kali ada rilis baru.","新しいバージョンはこのページで公開されます。新しいリリースがあるたびに、ダウンロードボタンも更新されます。"],
@@ -452,6 +484,23 @@ const D={
 "Indie made":["Karya indie","インディー制作"],"Download":["Unduh","ダウンロード"],"Streamless Installer":["Streamless Installer","Streamless インストーラー"],"Streamless Portable":["Streamless Portable","Streamless ポータブル版"],
 "Wireless Screen Capture":["Tangkapan Layar Nirkabel","ワイヤレス画面キャプチャ"],"Wireless Camera Capture":["Tangkapan Kamera Nirkabel","ワイヤレスカメラキャプチャ"],"QR Code & PIN Connection":["Koneksi QR Code & PIN","QRコード・PIN接続"],"Multiple Device Support":["Dukungan Banyak Perangkat","複数デバイス対応"],"Automatic Reconnection":["Sambung Ulang Otomatis","自動再接続"],"Secure Connection":["Koneksi Aman","セキュアな接続"],
 "Interactive OBS Setup Guide":["Panduan Setup OBS Interaktif","インタラクティブなOBS設定ガイド"],"Improved Windows Transparent Popup":["Popup Transparan Windows yang Lebih Baik","改善されたWindows透過ポップアップ"],"Independent External Popup Window":["Jendela Popup Eksternal Mandiri","独立した外部ポップアップウィンドウ"],"Smooth Avatar Expression Transitions":["Transisi Ekspresi Avatar yang Halus","滑らかなアバター表情の切り替え"],"Quick Expression Bar":["Bilah Ekspresi Cepat","クイック表情バー"],"Smooth Expression Transitions Setting":["Pengaturan Transisi Ekspresi Halus","表情トランジションのなめらか設定"],
+"SCREEN MIRRORING SOFTWARE":["SOFTWARE SCREEN MIRRORING","画面ミラーリングソフト"],
+"Your Screen, Your Control.":["Layarmu, kendalimu.","あなたの画面を、あなたの手に。"],
+"A simple Windows application that mirrors your Android device to your computer with customizable quality and performance settings.":["Aplikasi Windows sederhana yang menampilkan layar perangkat Android di komputermu, dengan pengaturan kualitas dan performa yang bisa disesuaikan.","Androidデバイスの画面をパソコンに表示する、シンプルなWindowsアプリ。画質とパフォーマンスを細かく設定できます。"],
+"Phone-to-PC Screen Mirroring":["Screen Mirroring HP ke PC","スマホからPCへの画面ミラーリング"],"Windows App":["Aplikasi Windows","Windowsアプリ"],"Android App":["Aplikasi Android","Androidアプリ"],
+"Download coming soon":["Unduhan segera hadir","ダウンロードは近日公開"],"Download EasyMirror":["Unduh EasyMirror","EasyMirrorをダウンロード"],
+"What is EasyMirror?":["Apa itu EasyMirror?","EasyMirrorとは？"],
+"EasyMirror is a Windows app that mirrors your Android phone screen to your PC over USB or Wi-Fi. It requires an Android device with USB debugging enabled and ADB (Android Debug Bridge).":["EasyMirror adalah aplikasi Windows yang menampilkan layar HP Android di PC lewat USB atau Wi-Fi. Dibutuhkan perangkat Android dengan USB debugging aktif dan ADB (Android Debug Bridge).","EasyMirrorは、Androidスマホの画面をUSBまたはWi-FiでPCにミラーリングするWindowsアプリです。USBデバッグを有効にしたAndroidデバイスとADB（Android Debug Bridge）が必要です。"],
+"Device Detection":["Deteksi Perangkat","デバイスの自動検出"],"USB & Wi-Fi Support":["Dukungan USB & Wi-Fi","USB・Wi-Fi対応"],
+"720p, 1080p, or Original Quality":["Kualitas 720p, 1080p, atau Asli","720p・1080p・オリジナル画質"],"Fast, Balanced & Smooth Modes":["Mode Cepat, Seimbang & Halus","高速・バランス・スムーズモード"],
+"30 to 120 FPS":["30 hingga 120 FPS","30〜120 FPS"],"Screen Recording":["Perekaman Layar","画面録画"],"Audio Control":["Kontrol Audio","音声コントロール"],"Battery Saving":["Hemat Baterai","バッテリー節約"],
+"Requirements":["Persyaratan","動作要件"],"Android device":["Perangkat Android","Androidデバイス"],"USB Debugging":["USB Debugging","USBデバッグ"],
+"How do I use EasyMirror?":["Bagaimana cara memakai EasyMirror?","EasyMirrorの使い方は？"],
+"Connect your Android phone to your PC via USB, enable USB debugging, open EasyMirror, choose your settings, and click Start Mirroring. For wireless mirroring, switch to Wi-Fi mode and unplug the USB cable first.":["Sambungkan HP Android ke PC lewat USB, aktifkan USB debugging, buka EasyMirror, pilih pengaturanmu, lalu klik Start Mirroring. Untuk mirroring nirkabel, pindah ke mode Wi-Fi dan cabut kabel USB terlebih dahulu.","AndroidスマホをUSBでPCに接続し、USBデバッグを有効にしてEasyMirrorを開き、設定を選んで「Start Mirroring」をクリックします。ワイヤレスで使う場合は、Wi-Fiモードに切り替えてからUSBケーブルを抜いてください。"],
+"Android Device Detection":["Deteksi Perangkat Android","Androidデバイスの検出"],"USB & Wi-Fi Screen Mirroring":["Screen Mirroring via USB & Wi-Fi","USB・Wi-Fiでの画面ミラーリング"],
+"Wireless Mirroring Mode":["Mode Mirroring Nirkabel","ワイヤレスミラーリングモード"],"Quality Presets & Performance Modes":["Preset Kualitas & Mode Performa","画質プリセットとパフォーマンスモード"],
+"Frame Rates up to 120 FPS":["Frame Rate hingga 120 FPS","最大120 FPSのフレームレート"],"Screenshot & Screen Recording":["Screenshot & Perekaman Layar","スクリーンショットと画面録画"],
+"Audio Control & Battery Saving":["Kontrol Audio & Hemat Baterai","音声コントロールとバッテリー節約"],"Modern, User-Friendly Interface":["Antarmuka Modern & Ramah Pengguna","モダンで使いやすい画面"],
 "Toggle menu":["Buka/tutup menu","メニューを切り替え"],"Primary":["Utama","メイン"],"Clone commands for both repositories":["Perintah clone untuk kedua repositori","両リポジトリのクローンコマンド"]
 };
 let L='en';try{L=localStorage.getItem('lang')}catch(e){}
@@ -531,6 +580,13 @@ mic.onclick=async()=>{
   mic.textContent=T('Stop mic');mic.setAttribute('aria-pressed','true');ms.textContent=T('Listening… say something. Nothing leaves your browser.');tick()}
  catch(e){stream=null;ms.textContent=T('Microphone unavailable or blocked. Press and hold the avatars instead.')}
 };
+/* EasyMirror mockup */
+$$('.mir').forEach(w=>{const b=$('.mgo',w),st=$('.st',w);let on=false;
+ const set=o=>{on=o;w.classList.toggle('on',o);b.classList.toggle('stop',o);b.textContent=o?'Stop':'Start mirroring';st.textContent=o?'Mirroring':'Ready'};
+ b.onclick=()=>set(!on);set(false);
+ const cyc=[['USB','Wi-Fi'],['1080p','720p','Original'],['60 FPS','90 FPS','120 FPS','30 FPS']];
+ $$('.cfg span',w).forEach((c,i)=>{let k=0;c.tabIndex=0;c.setAttribute('role','button');c.onclick=()=>{k=(k+1)%cyc[i].length;c.textContent=cyc[i][k]};c.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();c.click()}}});
+ new IntersectionObserver((es,ob)=>{if(es[0].isIntersecting){ob.disconnect();if(!reduce)setTimeout(()=>set(true),900)}},{threshold:.5}).observe(w)});
 $$('.lang button').forEach(b=>b.addEventListener('click',()=>{L=b.dataset.l;try{localStorage.setItem('lang',L)}catch(e){}
  apply();
  mic.textContent=T(stream?'Stop mic':'Try it with your mic');
