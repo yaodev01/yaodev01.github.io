@@ -659,7 +659,10 @@ footer::after{content:"captionly"}
 .gk{border:2.5px dashed #fff;border-radius:20px;padding:28px;color:#fff;align-self:start}
 .gkt{font:800 22px "Plus Jakarta Sans",Inter,"Noto Sans JP",sans-serif;letter-spacing:-.03em;margin-bottom:14px}
 .dnotes{margin:0;max-width:none;gap:12px;font-size:15px;color:#D4D4D4}
-@media(max-width:960px){.dlgrid{grid-template-columns:1fr}}</style>
+@media(max-width:960px){.dlgrid{grid-template-columns:1fr}}.hero .hg>div:first-child>h1.cap-h{font-size:clamp(32px,4.2vw,64px);line-height:1.06;letter-spacing:-.04em}
+.cap-h span{display:block}
+html[lang=ja] .hero .hg>div:first-child>h1.cap-h{font-size:clamp(30px,3.8vw,56px);line-height:1.2;letter-spacing:0}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -674,7 +677,7 @@ footer::after{content:"captionly"}
 </header>
 <main id="main">
 <section class="hero" id="home"><div class="wrap hg">
-<div><span class="kick">CAPTIONLY</span><h1>Your Voice. Your Subtitles. In Real Time.</h1>
+<div><span class="kick">CAPTIONLY</span><h1 class="cap-h"><span>Your Voice.</span> <span>Your Subtitles.</span> <span>In Real Time.</span></h1>
 <p class="lead">A real-time subtitle studio for streamers, gamers, VTubers, podcasters, and content creators. It turns your microphone input into live subtitles.</p>
 <div class="ctas"><a class="btn pri" href="#download">Download</a><a class="btn" href="#features">Features</a></div>
 <ul class="facts"><li>Free to use</li><li>Indie made</li><li>Local-first</li></ul></div>
@@ -707,6 +710,9 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 /* i18n */
 const MD='Captionly is a real-time subtitle studio for streamers and creators: live subtitles from your microphone, with a transparent overlay and OBS Studio support.';
 const D={
+"Your Voice.":["Suaramu.","あなたの声を、"],
+"Your Subtitles.":["Subtitlemu.","あなたの字幕を、"],
+"In Real Time.":["Real-time.","リアルタイムで。"],
 "Captionly is a real-time subtitle studio for streamers, gamers, VTubers, podcasters, and content creators. It turns your microphone input into live subtitles.":["Captionly adalah studio subtitle real-time untuk streamer, gamer, VTuber, podcaster, dan kreator konten. Suara dari mikrofonmu diubah menjadi subtitle langsung.","Captionlyは、配信者、ゲーマー、VTuber、ポッドキャスター、コンテンツクリエイターのためのリアルタイム字幕スタジオです。マイクの音声をライブ字幕に変換します。"],
 "Skip to content":["Langsung ke konten","コンテンツへスキップ"],
 "Home":["Beranda","ホーム"],
