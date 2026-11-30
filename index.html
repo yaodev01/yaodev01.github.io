@@ -10,7 +10,7 @@
 <meta property="og:title" content="yaodev — Simple tools. Better creations.">
 <meta property="og:description" content="Streamless Desktop and HeyTuber: lightweight, open-source Windows apps for creators.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Instrument+Serif:ital@1&display=swap">
@@ -487,8 +487,8 @@ footer::after{content:"yaodev"}
 <p class="desc">A real-time subtitle studio that turns your microphone input into live subtitles for streams and recordings.</p>
 <ul class="feat"><li>Real-Time Speech-to-Text</li><li>Subtitle Studio</li><li>Transparent Overlay</li><li>OBS Studio Browser Source</li><li>Click-Through Mode</li><li>Local-First Processing</li></ul>
 <a class="more" href="captionly.html">Learn more about Captionly →</a>
-<div class="dl"><div class="btns"><span class="btn pri dl-btn" aria-disabled="true">Download coming soon</span></div>
-<dl class="dl-info"><div><dt>Platform</dt><dd>Windows Desktop</dd></div><div><dt>Latest version</dt><dd>v1.0.0</dd></div></dl></div>
+<div class="dl"><div class="btns"><a class="btn pri dl-btn" href="https://github.com/yaodev01/Captionly/releases/download/v1.0.0(Update)/Captionly-Portable.zip" download="Captionly-Portable.zip">Download Standalone</a><a class="btn dl-btn alt" href="https://github.com/yaodev01/Captionly/releases/download/v1.0.0(Update)/Captionly-Portable.exe" download="Captionly-Portable.exe">Download Portable</a><a class="btn dl-btn alt" href="https://github.com/yaodev01/Captionly/releases/download/v1.0.0(Update)/Captionly-Lite.zip" download="Captionly-Lite.zip">Download Lite</a></div>
+<dl class="dl-info"><div><dt>Platform</dt><dd>Windows Desktop</dd></div><div><dt>Latest version</dt><dd>v1.0.0 (Update)</dd></div></dl><div class="wn"><p>What’s new</p><ul><li>Typography styles and font effects</li><li>Automatic subtitle overflow handling</li><li>Wrap and Ellipse display modes</li><li>AI Contextual Correction</li><li>Multiple secondary languages</li><li>Multiple translated output streams</li></ul></div></div>
 </div>
 <div class="cv" data-t="cap"></div>
 </article>
@@ -654,6 +654,15 @@ const D={
 "Learn more about Captionly →":["Pelajari Captionly lebih lanjut →","Captionlyについて詳しく →"],
 "What is Captionly?":["Apa itu Captionly?","Captionlyとは？"],
 "Captionly is a real-time subtitle studio. It turns your microphone input into live subtitles that you can show through a transparent overlay or an OBS Studio Browser Source.":["Captionly adalah studio subtitle real-time. Suara dari mikrofonmu diubah menjadi subtitle langsung yang bisa ditampilkan lewat overlay transparan atau Browser Source OBS Studio.","Captionlyはリアルタイム字幕スタジオです。マイクの音声をライブ字幕に変換し、透過オーバーレイやOBS Studioのブラウザソースで表示できます。"],
+"Download Standalone":["Unduh Standalone","スタンドアロン版をダウンロード"],
+"Download Portable":["Unduh Portable","ポータブル版をダウンロード"],
+"Download Lite":["Unduh Lite","Lite版をダウンロード"],
+"Typography styles and font effects":["Gaya tipografi dan efek font","タイポグラフィスタイルとフォントエフェクト"],
+"Automatic subtitle overflow handling":["Penanganan otomatis subtitle meluap","字幕のはみ出し自動処理"],
+"Wrap and Ellipse display modes":["Mode tampilan Wrap dan Ellipse","WrapとEllipseの表示モード"],
+"AI Contextual Correction":["AI Contextual Correction","AI文脈補正"],
+"Multiple secondary languages":["Beberapa bahasa sekunder","複数のセカンダリ言語"],
+"Multiple translated output streams":["Beberapa aliran output terjemahan","複数の翻訳出力ストリーム"],
 "Toggle menu":["Buka/tutup menu","メニューを切り替え"],"Primary":["Utama","メイン"],"Clone commands for both repositories":["Perintah clone untuk kedua repositori","両リポジトリのクローンコマンド"]
 };
 let L='en';try{L=localStorage.getItem('lang')}catch(e){}
